@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-155345-FCF0-ErdosCoprimalityThresholdsShareSharpGrowthConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "12f6ac4e36961d04f55fee5d5bfb38ba27e3fbaf20e5ff2f5938d76359c811d3",
+      "source": {
+        "revision": "08fd1bdd33fd88b97b4be97fc319f5b89e7bf785",
+        "path": "README.md",
+        "sha256": "7b3993eb0ecb1306ecca95b4f7aa3f33437dcf60edaa4dd677239ea578e406ae",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section II, printed p. 200, the first paragraph after equation 5, read with equations 4 and 5.",
+        "prior_credit": "Erdős asked whether the upper bound from equation 5 also holds for the base-two threshold. Formal Conjectures records the separate-constant reading. Liam Price’s reported upper bound treats both thresholds at the logarithm-of-two constant."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a real constant $c>0$ such that for every real $\\varepsilon>0$, $H(n)>\\exp\\!\\left(n^{(c-\\varepsilon)/\\log\\log n}\\right)$ for infinitely many positive integers $n$, and both $H(n)$ and $H_1(n)$ are less than $\\exp\\!\\left(n^{(c+\\varepsilon)/\\log\\log n}\\right)$ for all sufficiently large positive integers $n$?",
+          "title": "Erdős’s conjecture on the same upper growth constant for the pair and base-two thresholds",
+          "value": "The statement fixes the reading in which the same constant controls the two-sided bounds for the pair threshold and the eventual upper bound for the base-two threshold."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$，使得对每个实数 $\\varepsilon>0$，有无穷多个正整数 $n$ 满足 $H(n)>\\exp\\!\\left(n^{(c-\\varepsilon)/\\log\\log n}\\right)$，且所有充分大的正整数 $n$ 都满足 $H(n)$ 和 $H_1(n)$ 均小于 $\\exp\\!\\left(n^{(c+\\varepsilon)/\\log\\log n}\\right)$？",
+          "title": "埃尔德什关于成对互素阈值与底数二互素阈值共用增长常数的猜想",
+          "value": "该形式化明确检验同一常数能否同时控制成对阈值的双边增长与底数二互素阈值的最终上界。"
+        }
+      }
+    }
+  }
 }
