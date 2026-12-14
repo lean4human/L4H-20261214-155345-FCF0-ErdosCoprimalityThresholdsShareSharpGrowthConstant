@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "12f6ac4e36961d04f55fee5d5bfb38ba27e3fbaf20e5ff2f5938d76359c811d3",
-      "source": {
-        "revision": "ddb97a29735b86e46af2cc4342bfa985f2838def",
-        "path": "README.md",
-        "sha256": "d6d01b2ea647eecff89d5730e9c81441901e7f4772a09c65acd80dcf519aebf5",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Section II, printed p. 200, the first paragraph after equation 5, read with equations 4 and 5.",
-        "prior_credit": "Erdős asked whether the upper bound from equation 5 also holds for the base-two threshold. Formal Conjectures records the separate-constant reading. Liam Price’s reported upper bound treats both thresholds at the logarithm-of-two constant."
-      },
       "reading": {
         "en": {
           "statement": "Is there a real constant $c>0$ such that for every real $\\varepsilon>0$, $H(n)>\\exp\\!\\left(n^{(c-\\varepsilon)/\\log\\log n}\\right)$ for infinitely many positive integers $n$, and both $H(n)$ and $H_1(n)$ are less than $\\exp\\!\\left(n^{(c+\\varepsilon)/\\log\\log n}\\right)$ for all sufficiently large positive integers $n$?",
@@ -35,7 +23,43 @@
           "title": "埃尔德什关于成对互素阈值与底数二互素阈值共用增长常数的猜想",
           "value": "该形式化明确检验同一常数能否同时控制成对阈值的双边增长与底数二互素阈值的最终上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "n=1 时 H=3 且 K=2。n≥2 时 K 的候选最小值至少为 3。取 n≥3 使 log log n>0 且只去掉有限的初始指标。",
+        "correspondence": {
+          "conclusion": "无穷多 n 有 H(n)>B(n,c−ε)，充分大的 n 有 H(n) 和 K(n) 均小于 B(n,c+ε)。",
+          "correspondence": "取两个最终截点的最大值可合并上界。无穷多整数和任意离散截点后仍有见证等价。两个语言均将同一 c 用于三项。",
+          "definitions": "H 为一对幂差互素时较大底数的最小值。K 对应 H₁，用固定底数 2。B(n,a)=exp(n^(a/log(log n)))。",
+          "hypotheses": "阈值的底数至少为 2，n 为正整数。增长式用 n≥3。实数 c>0 先选定，并量化所有实数 ε>0。",
+          "reviewer": "site-review-AFuFpFxSq4r3kQDBCxaflK91b_FywRP85_-Sgw0uwRw",
+          "scope": "式（4）与式（5）的原刊同常数提问和式（5）的底数二扩展组成冻结命题。式（3）、式（6）、E770 整体最大公因数、E820 独立常数变体及无穷多次最小值提问均另有范围。",
+          "source_statement": "Erdős《Remarks on some problems in number theory》，Mathematica Balkanica 4（1974），印本第 200 页第 II 节式（4）、式（5）及 H₁ 定义后回用式（5）的句子。"
+        },
+        "dependencies": "源文用 Mathlib 的 Nat.Coprime、自然数 sInf、实数幂和自然对数表达闭合命题。原刊和后续文献在来源审查中提供定义、归功与部分界，形式验收取题仓正式回执。",
+        "domains": "自然数表示正整数指标和至少为 2 的底数。比较时将 H、K 嵌入实数。自然对数和实数幂属于同一实数尺度。",
+        "evidence": {
+          "audit_sha256": "72249299e69f256e6672fceda2f51e62b59d5e819646eea23ac5c3ea10baa878",
+          "owner_pull_request": 1,
+          "proposal_sha256": "104c773b2554db5e0a8a2147bbb10c957078a5cc63475d47ac72d702cb2d92b3"
+        },
+        "nonvacuity": "以 m=2^n−1 时 gcd(m^n−1,m)=1 的见证说明 n≥2 的候选集合非空，另有 n=1 的显式见证。",
+        "preparer": "site-publication-ddb97a29735b86e46af2cc4342bfa985f2838def",
+        "reviewer": "site-review-AFuFpFxSq4r3kQDBCxaflK91b_FywRP85_-Sgw0uwRw",
+        "source_sha256": "d6d01b2ea647eecff89d5730e9c81441901e7f4772a09c65acd80dcf519aebf5",
+        "target_digest": "12f6ac4e36961d04f55fee5d5bfb38ba27e3fbaf20e5ff2f5938d76359c811d3"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section II, printed p. 200, the first paragraph after equation 5, read with equations 4 and 5.",
+        "path": "README.md",
+        "prior_credit": "Erdős asked whether the upper bound from equation 5 also holds for the base-two threshold. Formal Conjectures records the separate-constant reading. Liam Price’s reported upper bound treats both thresholds at the logarithm-of-two constant.",
+        "revision": "ddb97a29735b86e46af2cc4342bfa985f2838def",
+        "sha256": "d6d01b2ea647eecff89d5730e9c81441901e7f4772a09c65acd80dcf519aebf5"
+      },
+      "state": "ready",
+      "target_digest": "12f6ac4e36961d04f55fee5d5bfb38ba27e3fbaf20e5ff2f5938d76359c811d3"
     }
   }
 }
